@@ -361,10 +361,10 @@ nav {
 
 .case-meta-item dt {
   font-family: var(--body-font);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   color: var(--black);
   margin-bottom: 4px;
 }
