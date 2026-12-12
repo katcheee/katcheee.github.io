@@ -473,6 +473,9 @@ nav {
   font-weight: 500;
   color: #2f3525;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .flow-arrow {
@@ -489,6 +492,11 @@ nav {
   margin-bottom: 20px;
   color: var(--black);
   line-height: 1.2;
+}
+
+.framework-list {
+  list-style: none;
+  padding: 0;
 }
 
 .case-section p {
@@ -958,6 +966,7 @@ nav {
   padding-top: 0.5rem;
 }
 
+.about-text h1,
 .about-text h2 {
   font-family: var(--heading-font);
   font-size: 1.8rem;
