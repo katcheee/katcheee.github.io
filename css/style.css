@@ -150,7 +150,8 @@ nav {
   max-width: 950px;
 }
 
-.home-hero h1 {
+.home-hero h1,
+.home-hero .hero-mobile {
   font-family: var(--heading-font);
   font-size: clamp(2.3125rem, 5vw, 3.8125rem);
   font-weight: 400;
