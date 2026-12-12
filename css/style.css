@@ -39,7 +39,7 @@
   --black: #1a1a1a;
   --dark-gray: #3d3d3d;
   --mid-gray: #6e6e6e;
-  --soft-gray: #767676;
+  --soft-gray: #717171;
   --light-gray: #ebebeb;
   --white: #ffffff;
   --max-width: 1200px;
@@ -848,7 +848,7 @@ nav {
   font-family: var(--heading-font);
   font-size: 50px;
   font-weight: 100;
-  color: #b6d578;
+  color: #7a9640;
   flex-shrink: 0;
   line-height: 1;
   min-width: 36px;
