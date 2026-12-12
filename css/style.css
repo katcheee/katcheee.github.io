@@ -413,7 +413,37 @@ nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
+  align-items: stretch;
+}
+
+.findings-flow-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
   align-items: center;
+}
+
+.findings-flow-figure .findings-flow {
+  flex: 1;
+  height: auto;
+  width: 100%;
+}
+
+.findings-image {
+  display: flex;
+  flex-direction: column;
+}
+
+.findings-image figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.findings-image figure img {
+  flex: 1;
+  min-height: 0;
 }
 
 .findings-image img {
@@ -537,6 +567,21 @@ nav {
   overflow: hidden;
 }
 
+.video-cell figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.video-cell figure img {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
 .video-cell video {
   width: 100%;
   height: 100%;
@@ -545,11 +590,10 @@ nav {
   background: #000;
 }
 
-.video-cell img {
+.video-cell > img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
   display: block;
+  object-fit: cover;
 }
 
 .case-insight h3 {
@@ -829,6 +873,10 @@ nav {
   width: 78%;
 }
 
+.case-images > figure {
+  margin: 0;
+}
+
 .image-grid {
   display: grid;
   gap: 16px;
@@ -858,6 +906,11 @@ nav {
 }
 
 .image-grid figcaption,
+.case-images figcaption,
+.case-section figcaption,
+.insights-grid figcaption,
+.findings-flow-figure figcaption,
+.findings-image figcaption,
 .image-caption {
   padding: 12px 0 0;
   font-size: 11px;
