@@ -166,7 +166,7 @@ nav {
 .home-hero .hero-sub {
   margin-top: 1rem;
   font-size: 0.9375rem;
-  color: var(--mid-gray);
+  color: #626262;
   line-height: 1.7;
   font-weight: 500;
 }
@@ -1097,7 +1097,7 @@ footer {
 
 footer p {
   font-size: 0.8125rem;
-  color: var(--soft-gray);
+  color: #767676;
   font-weight: 500;
 }
 
